@@ -14,6 +14,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/", "/test/"],
     },
-    // sitemap: "https://acme.com/sitemap.xml",
+    sitemap: "https://gogogo2115.github.io/sitemap.xml",
   };
 }

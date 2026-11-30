@@ -8,5 +8,5 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [];
+  return [{ url: "https://gogogo2115.github.io/", lastModified: new Date() }];
 }
