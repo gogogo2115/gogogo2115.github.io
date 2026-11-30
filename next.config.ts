@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   turbopack: {
     rules: {
       "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" },
+      "*.svg": { condition: { not: { query: /[?&]url(?=&|$)/ } }, loaders: ["@svgr/webpack"], as: "*.js" },
     },
   },
 };
