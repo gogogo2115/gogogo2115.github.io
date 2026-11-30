@@ -1,3 +1,4 @@
+import { QueryPrefetchProvider } from "@/lib/query/QueryPrefetchProvider";
 import "@/styles/globals.css";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
@@ -14,7 +15,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko-KR" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body id="__next" className="min-h-full flex flex-col">
-        {children}
+        <QueryPrefetchProvider>{children}</QueryPrefetchProvider>
       </body>
     </html>
   );
