@@ -7,9 +7,6 @@ import type { MetadataRoute } from "next";
 // force-static : 정적 렌더링을 강제하고, cookies(), headers(), useSearchParams()가 빈 값을 반환
 export const dynamic = "force-static";
 
-// // ISR을 사용하여 일정 시간(초)마다 재생성하도록 설정
-// export const revalidate = 6000;
-
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
