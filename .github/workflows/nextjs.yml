@@ -9,6 +9,11 @@ on:
   push:
     branches: ["master"]
 
+  # 빌드 스케줄러 추가
+  # 매시 17분에 실행으로 00분이나 30분의 몰림을 피하기 위함
+  schedule:
+    - cron: "17 */6 * * *"
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -55,6 +60,7 @@ jobs:
           cache: ${{ steps.detect-package-manager.outputs.manager }}
       - name: Setup Pages
         uses: actions/configure-pages@v6
+        # 반드시 주석처리 할 것
         # with:
         #   # Automatically inject basePath in your Next.js configuration file and disable
         #   # server side image optimization (https://nextjs.org/docs/api-reference/next/image#unoptimized).
